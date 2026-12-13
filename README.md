@@ -2,7 +2,7 @@
 <h3 align="center">Vulnerability Management · Penetration Testing · Red Teaming</h3>
 
 <p align="center">
-  [badges: https://jeet-ramoliya.vercel.app · LinkedIn (jeetramoliya) · Hack The Box (Hacker) · Google Scholar · jeetramoliya10@gmail.com]
+  [Portfolio: https://jeet-ramoliya.vercel.app · LinkedIn (jeetramoliya) · Hack The Box (Hacker) · Google Scholar · jeetramoliya10@gmail.com]
 </p>
 
 Cybersecurity professional focused on offensive security and red team operations: network, web, API, cloud, infrastructure, Active Directory and LLM exploitation.
